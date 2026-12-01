@@ -1,88 +1,150 @@
-# 🩺 CRCLE Health – Healthcare & Wellness eCommerce Platform
 
-**Website:** https://crclehealth.com  
-**Platform:** Shopify
+<div align="left">
 
----
+  <h1>CRCLE Health - Health and Wellbeing E-commerce site</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://crclehealth.com" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**CRCLE Health** is a Shopify-based healthcare and wellness eCommerce platform offering **condition-focused health products** designed to support everyday wellbeing.
+  <img src="https://img.shields.io/badge/Platform-Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Technology-Liquid-67B3E7?style=for-the-badge" />
 
-The website presents product categories such as **Allergy Relief, Heartburn Relief, Cold & Sinus, Pain Relief, and Hair Growth solutions for men and women**, all delivered through a clean, medically-inspired, and trust-focused digital experience.
+</div>
 
-The project focused on creating clarity, credibility, and ease of navigation while supporting seamless online purchasing.
+<hr>
 
----
+<h2>Project Summary</h2>
 
-## 🎯 Project Goals
+<p>
+  This is a health and wellbeing e-commerce site which utilises the Shopify platform and specialises in supplying health related items relating to a range of health conditions.
+</p>
 
-- Organise healthcare products by condition for easy discovery  
-- Build trust through clean, medical-focused design  
-- Enable smooth and secure eCommerce transactions  
-- Deliver a scalable Shopify solution for product expansion  
+<p>
+  It has a number of health product sections from Allergy, Heartburn, Cold/Sinus and Pain, plus male and female hair enhancing. The site has a simple, yet professional and trustworthy feel.
+</p>
 
----
+<p>
+  This involved designing an easy to use, trustworthy and navigable site and also facilitating hassle free e-commerce functionality.
+</p>
 
-## 🚀 Key Features & Custom Development
+<hr>
 
-### 🧴 Condition-Based Product Navigation
-- Structured product categories by health concern  
-- Visual icons to simplify product selection  
-- Clear product grouping for faster decision-making  
+<h2>Goals</h2>
 
-### 🛒 Shopify eCommerce Setup
-- Shopify store configuration for healthcare products  
-- Secure checkout and payment integration  
-- Product pages optimised for clarity and trust  
+<ul>
+  <li>To categorise healthcare products.</li>
+  <li>To produce a professional and trustworthy site.</li>
+  <li>To provide effortless and secure e-commerce functionality.</li>
+  <li>To implement a adaptable e-commerce solution on the Shopify platform which will allow for future product additions.</li>
+</ul>
 
-### 🎨 Trust-Focused UI & Design
-- Clean, clinical design with soft, calming colors  
-- Minimal layouts for easy readability  
-- Clear hierarchy supporting informed purchases  
+<hr>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and assets for fast load times  
-- Smooth navigation across product collections  
+<h2>Functionality & Bespoke Features</h2>
 
----
+<h3>Conditions based navigation</h3>
 
-## 🏢 Business & Brand Context
+<ul>
+  <li>Grouping together products related to particular health issues.</li>
+  <li>Using icons to further assist product navigation.</li>
+  <li>Simple classification so that customers can easily ascertain suitable products.</li>
+</ul>
 
-CRCLE Health focuses on providing **accessible, condition-specific wellness solutions** through a user-friendly online platform.
+<h3>🛒 E-commerce</h3>
 
-The website supports:
-- Healthcare-focused product discovery  
-- Condition-based shopping experience  
-- Clear and trustworthy presentation  
-- Scalable eCommerce growth  
+<ul>
+  <li>Implementation of e-commerce functionality for healthcare products.</li>
+  <li>Secure payment options.</li>
+  <li>Well-designed, trustworthy product pages.</li>
+</ul>
 
-The design prioritises **clarity, simplicity, and consumer confidence**, essential in the healthcare space.
+<h3>🎨 Professional & Trustworthy</h3>
 
----
+<ul>
+  <li>Professional and medical styled, using gentle and relaxing hues.</li>
+  <li>Simple site structure.</li>
+  <li>Logical information presentation to facilitate good purchasing decisions.</li>
+</ul>
 
-## 🧰 Technical Stack
+<h3>📱 Adaptability & Speed</h3>
 
-- **Platform:** Shopify  
-- **Theme Customisation:** Liquid, HTML, CSS, JavaScript  
-- **eCommerce:** Condition-based collections & secure checkout  
-- **Performance:** Optimised for speed and mobile usability  
+<ul>
+  <li>Adaptable to desktop, tablet and mobile.</li>
+  <li>Enhanced image and file loading speeds.</li>
+  <li>Facilitate easy navigation between product groupings.</li>
+</ul>
 
----
+<hr>
 
-## 🎯 Outcome
+<h2>Business & Brand Background</h2>
 
-The final platform delivers:
+<p>
+  CRCLE Health specialises in supplying straightforward health and wellbeing items, grouped under relevant health headings, on a simple and approachable online site.
+</p>
 
-- Clear and intuitive health product navigation  
-- Strong trust-building and professional design  
-- Smooth and secure checkout flow  
-- Easy product and category management  
-- A scalable Shopify foundation for future growth  
+<p>Its site offers:</p>
 
----
+<ul>
+  <li>Health orientated product search functionality.</li>
+  <li>Condition related shopping.</li>
+  <li>Easy to understand and trustworthy information.</li>
+  <li>Adaptable e-commerce functionality.</li>
+</ul>
 
-👤 **Author**  
-Developed by **Mandeep Kumar**  
-For portfolio and demonstration purposes.
+<p>
+  Good legibility, straightforwardness and trust are key considerations for a health orientated business.
+</p>
+
+<hr>
+
+<h2>Tools Used</h2>
+
+<table>
+  <tr>
+    <td><strong>Platform</strong></td>
+    <td>Shopify</td>
+  </tr>
+  <tr>
+    <td><strong>Site theme</strong></td>
+    <td>Liquid, HTML, CSS and JavaScript</td>
+  </tr>
+  <tr>
+    <td><strong>E-commerce</strong></td>
+    <td>Conditions specific product listings and secure payment method</td>
+  </tr>
+  <tr>
+    <td><strong>Speed and adaptability</strong></td>
+    <td>Speed and adaptability</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>Results</h2>
+
+<p>The resulting site enables:</p>
+
+<ul>
+  <li>Straightforward health product navigation.</li>
+  <li>Excellent trust and professional design.</li>
+  <li>Effortless and secure e-commerce functionality.</li>
+  <li>Simple product and category administration.</li>
+  <li>An adaptable Shopify e-commerce base for ongoing development.</li>
+</ul>
+
+<hr>
+
+<h2>Author</h2>
+
+<p><strong>Mandeep Kumar</strong></p>
+
+<p>For portfolio and exemplar purposes.</p>
+
+<hr>
+
+<div align="left">
+  <a href="https://crclehealth.com" target="_blank">
+    <strong>CRCLE Health – Visit Website ↗</strong>
+  </a>
+</div>
